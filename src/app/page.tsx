@@ -42,19 +42,20 @@ const App = () => {
 				statusCounts={{ all: 10, new: 5, approved: 3, rejected: 2 }}
 			/>
 
-			<RequestsTable
-				applications={applications}
-				onRowClick={setSelectedApplication}
-			/>
-
-			<Pagination
-				currentPage={currentPage}
-				totalPages={totalPages}
-				startIndex={startIndex}
-				itemsPerPage={itemsPerPage}
-				totalItems={filteredTotal}
-				onPageChange={setCurrentPage}
-			/>
+			<div className='bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden'>
+				<RequestsTable
+					applications={applications}
+					onRowClick={setSelectedApplication}
+				/>
+				<Pagination
+					currentPage={currentPage}
+					totalPages={totalPages}
+					startIndex={startIndex}
+					itemsPerPage={itemsPerPage}
+					totalItems={filteredTotal}
+					onPageChange={setCurrentPage}
+				/>
+			</div>
 
 			{selectedApplication && (
 				<EditRequestModal
