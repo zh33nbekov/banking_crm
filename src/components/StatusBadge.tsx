@@ -1,4 +1,4 @@
-interface StatusBadgeProps {
+type StatusBadgeProps = {
 	status: 'new' | 'approved' | 'rejected'
 }
 
@@ -10,9 +10,9 @@ export const StatusBadge = ({ status }: StatusBadgeProps) => {
 	}
 
 	const labels = {
-		new: 'New',
-		approved: 'Approved',
-		rejected: 'Rejected',
+		new: 'Новый',
+		approved: 'Одобренный',
+		rejected: 'Отклоненный',
 	}
 
 	return (
